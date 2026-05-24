@@ -4,16 +4,6 @@ A collection of **8 end-to-end data analysis projects** completed during my inte
 
 ---
 
-## 🗂️ Table of Contents
-
-- [Overview](#overview)
-- [Projects](#projects)
-- [Skills & Tools](#skills--tools)
-- [Repository Structure](#repository-structure)
-- [About Me](#about-me)
-
----
-
 ## Overview
 
 This internship focused on solving real-world business problems using data. Each task tackles a different domain and analytical technique, using industry-standard tools including **Python**, **SQL**, **Excel**, and **Power BI**.
